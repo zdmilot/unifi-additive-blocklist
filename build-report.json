@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T07:22:34.233166+00:00",
-  "previous": 267179,
-  "added": 1082,
+  "generated_at": "2026-11-30T07:27:48.654243+00:00",
+  "previous": 268261,
+  "added": 890,
   "removed": 0,
-  "total": 268261,
-  "sha256": "655a56cd77c9bb58e033a9e56da62227c8e8a1df4d797b46e832ff8e64e232a3",
+  "total": 269151,
+  "sha256": "ddb1bf2816975f7ab4cd9d761eadace53bdfa45b22c557099a627b8a3cf0b2e7",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
       "location": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt",
       "license": "GPL-3.0",
-      "domains": 179778,
-      "sha256": "f064af396ae933cb25e2e1420c8fd8a010f0793e786b59db5a98ac775246d476"
+      "domains": 179598,
+      "sha256": "ce7f25869323f7407022b082244996d6194fcaa48a61c2617d7f2dc113a73ca8"
     }
   ],
-  "adblock_sha256": "e1af5d95bbfcc51ce1a68861ff5198918fee59239456aabae884a21a1f381cd1"
+  "adblock_sha256": "e52c87cf36f7d85e5dd9d6a059a8be3b81425390cce16fc3be3af87c91b0506a"
 }
